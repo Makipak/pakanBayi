@@ -13,6 +13,7 @@ import { KalenderStudi } from "@/components/KalenderStudi";
 import { KeteranganHarian } from "@/components/KeteranganHarian";
 import { KonsumsiNuggetCard } from "@/components/KonsumsiNuggetCard";
 import { LabChart } from "@/components/LabChart";
+import { StandarGiziCard } from "@/components/StandarGiziCard";
 
 export default async function KaderBalitaDetailPage(
   props: PageProps<"/kader/balita/[id]">
@@ -68,6 +69,14 @@ export default async function KaderBalitaDetailPage(
         </div>
         <StatusBadge status={balita.status} />
       </div>
+
+      <StandarGiziCard
+        usiaBulan={balita.usiaBulan}
+        beratAwal={balita.beratBadanAwal}
+        beratTerakhir={beratTerakhir}
+        baseline={baseline}
+        endline={endline}
+      />
 
       <KalenderStudi
         balitaId={balita.id}

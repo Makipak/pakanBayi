@@ -11,6 +11,7 @@ import { KalenderStudi } from "@/components/KalenderStudi";
 import { KeteranganHarian } from "@/components/KeteranganHarian";
 import { KonsumsiNuggetCard } from "@/components/KonsumsiNuggetCard";
 import { LabChart } from "@/components/LabChart";
+import { StandarGiziCard } from "@/components/StandarGiziCard";
 import { CatatanHarianForm } from "@/components/CatatanHarianForm";
 import { BalitaStatusForm } from "@/components/BalitaStatusForm";
 import { BalitaEditForm } from "@/components/BalitaEditForm";
@@ -98,6 +99,14 @@ export default async function AdminBalitaDetailPage(
           beratBadanAwal: balita.beratBadanAwal,
           kaderId: balita.kaderId,
         }}
+      />
+
+      <StandarGiziCard
+        usiaBulan={balita.usiaBulan}
+        beratAwal={balita.beratBadanAwal}
+        beratTerakhir={beratTerakhir}
+        baseline={baseline}
+        endline={endline}
       />
 
       <KalenderStudi
